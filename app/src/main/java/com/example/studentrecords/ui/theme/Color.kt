@@ -2,10 +2,16 @@ package com.example.studentrecords.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Light mode
+val PrimaryLight = Color(0xFF1565C0)
+val OnPrimaryLight = Color(0xFFFFFFFF)
+val SecondaryLight = Color(0xFF00897B)
+val BackgroundLight = Color(0xFFF7F9FC)
+val SurfaceLight = Color(0xFFFFFFFF)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Dark mode
+val PrimaryDark = Color(0xFF90CAF9)
+val OnPrimaryDark = Color(0xFF0D2A4A)
+val SecondaryDark = Color(0xFF80CBC4)
+val BackgroundDark = Color(0xFF121418)
+val SurfaceDark = Color(0xFF1C1F26)
